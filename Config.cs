@@ -8,14 +8,14 @@
     // ----- window -----
     public const int height = 640;
     public const int width = 640;
-    public const byte size = 4;
+    public const byte size = 2;
     public static int speed = 140; 
     public static bool FPSflag = true;
     public static bool Sflag = false; //stop flag
     public static bool Pflag = true; //pause flag
     public static bool Dflag = true; // draw flag
-    public const int maxX = width / size;
-    public const int maxY = height / size;
+    public const int maxX = width / size; //удалить
+    public const int maxY = height / size; //удалить
 
     // ----- simulation -----
     public static int foodCount = 200;

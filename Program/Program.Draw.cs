@@ -1,59 +1,40 @@
-﻿using System.ComponentModel;
-using System.Diagnostics.CodeAnalysis;
-using System.Security.Cryptography.X509Certificates;
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
 using Raylib_cs;
-using System.Threading;
 using static Raylib_cs.Raylib;
-using pixellife;
 
-class Program
+partial class Program
 {
-    static public int[,,] mash = new int[g.maxX, g.maxY, 2];
-    static public bool endflag = false;
-    
-    static void Main()
-    {
-
-        Thread setting = new Thread(() =>
-        {
-            Application.SetHighDpiMode(HighDpiMode.SystemAware);
-            Application.EnableVisualStyles();
-            Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(new pixellife.Form1());
-        });
-        setting.SetApartmentState(ApartmentState.STA);
-        setting.Start();
-
-        while (endflag == false) { g.Sflag = false; Draw();}
-    }
-
-    public static void Draw()
+    public static partial void Draw()
     {
         mash = new int[g.width / g.size, g.height / g.size, 2];
 
-        Bot.init(0);
-        initFood();
+        Bot.Init(0);
+        InitFood();
         a.restart();
 
-        InitWindow(g.width, g.height, "pixel");
+        InitWindow(g.width, g.height, "pixel_life");
         SetTargetFPS(g.speed);
 
         while (WindowShouldClose() == false && g.Sflag == false)
         {
-            
+
             if (g.Pflag == false)
             {
                 if (Bot.countAlive <= 0)
                 {
                     mash = new int[g.width / g.size, g.height / g.size, 2];
-                    Bot.init(1);
-                    initFood();
+                    Bot.Init(1);
+                    InitFood();
                     if (a.Aflag == true) { a.end(); }
                 }
 
                 for (int i = 0; i < Bot.countAll; i++)
                 {
-                    if (Bot.bots[i].alive) { Bot.bots[i].move(); }
+                    if (Bot.bots[i].alive) { Bot.bots[i].Move(); }
                 }
 
                 if (a.Aflag == true) { a.timer++; }
@@ -90,18 +71,4 @@ class Program
         CloseWindow();
     }
 
-    public static void initFood()
-    {
-        Random rnd = new Random();
-        int i = 0;
-        int tmpx, tmpy;
-
-        while (i < g.foodCount)
-        {
-            tmpx = rnd.Next(g.width / g.size);
-            tmpy = rnd.Next(g.height / g.size);
-
-            if (mash[tmpx, tmpy, 0] == 0) { mash[tmpx, tmpy, 0] = 2; i++; }
-        }
-    }
 }

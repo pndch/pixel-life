@@ -19,7 +19,8 @@
         "runtime": {
           "lib/net6.0/Newtonsoft.Json.dll": {
             "assemblyVersion": "13.0.0.0",
-            "fileVersion": "13.0.3.27908"
+            "fileVersion": "13.0.3.27908",
+            "localPath": "Newtonsoft.Json.dll"
           }
         }
       },
@@ -31,7 +32,8 @@
         "runtime": {
           "lib/net9.0/RayGUI_cs.dll": {
             "assemblyVersion": "2.0.3.1",
-            "fileVersion": "2.0.3.1"
+            "fileVersion": "2.0.3.1",
+            "localPath": "RayGUI_cs.dll"
           }
         }
       },
@@ -39,34 +41,40 @@
         "runtime": {
           "lib/net8.0/Raylib-cs.dll": {
             "assemblyVersion": "0.0.0.0",
-            "fileVersion": "0.0.0.0"
+            "fileVersion": "0.0.0.0",
+            "localPath": "Raylib-cs.dll"
           }
         },
         "runtimeTargets": {
           "runtimes/linux-x64/native/libraylib.so": {
             "rid": "linux-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0"
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/linux-x64/native/libraylib.so"
           },
           "runtimes/osx-arm64/native/libraylib.dylib": {
             "rid": "osx-arm64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0"
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/osx-arm64/native/libraylib.dylib"
           },
           "runtimes/osx-x64/native/libraylib.dylib": {
             "rid": "osx-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0"
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/osx-x64/native/libraylib.dylib"
           },
           "runtimes/win-x64/native/raylib.dll": {
             "rid": "win-x64",
             "assetType": "native",
-            "fileVersion": "0.0.0.0"
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/win-x64/native/raylib.dll"
           },
           "runtimes/win-x86/native/raylib.dll": {
             "rid": "win-x86",
             "assetType": "native",
-            "fileVersion": "0.0.0.0"
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/win-x86/native/raylib.dll"
           }
         }
       }

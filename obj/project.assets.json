@@ -1,7 +1,7 @@
 {
-  "version": 3,
+  "version": 4,
   "targets": {
-    "net9.0-windows7.0": {
+    "net9.0-windows": {
       "Newtonsoft.Json/13.0.3": {
         "type": "package",
         "compile": {
@@ -135,7 +135,7 @@
     }
   },
   "projectFileDependencyGroups": {
-    "net9.0-windows7.0": [
+    "net9.0-windows": [
       "RayGUI-cs >= 2.0.3.1",
       "Raylib-cs >= 7.0.2"
     ]
@@ -147,11 +147,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "A:\\repositories\\pixellife\\pixellife.csproj",
+      "projectUniqueName": "D:\\repositories\\pixellife\\pixellife.csproj",
       "projectName": "pixellife",
-      "projectPath": "A:\\repositories\\pixellife\\pixellife.csproj",
+      "projectPath": "D:\\repositories\\pixellife\\pixellife.csproj",
       "packagesPath": "C:\\Users\\Egorp\\.nuget\\packages\\",
-      "outputPath": "A:\\repositories\\pixellife\\obj\\",
+      "outputPath": "D:\\repositories\\pixellife\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -170,7 +170,8 @@
         "https://api.nuget.org/v3/index.json": {}
       },
       "frameworks": {
-        "net9.0-windows7.0": {
+        "net9.0-windows": {
+          "framework": "net9.0-windows7.0",
           "targetAlias": "net9.0-windows",
           "projectReferences": {}
         }
@@ -185,10 +186,11 @@
         "auditLevel": "low",
         "auditMode": "direct"
       },
-      "SdkAnalysisLevel": "9.0.300"
+      "SdkAnalysisLevel": "11.0.100"
     },
     "frameworks": {
-      "net9.0-windows7.0": {
+      "net9.0-windows": {
+        "framework": "net9.0-windows7.0",
         "targetAlias": "net9.0-windows",
         "dependencies": {
           "RayGUI-cs": {
@@ -219,7 +221,7 @@
             "privateAssets": "none"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.311/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\11.0.100/PortableRuntimeIdentifierGraph.json"
       }
     }
   }
