@@ -8,7 +8,6 @@ using pixellife;
 
 partial class Program
 {
-    static public int[,,] mash = new int[g.maxX, g.maxY, 2];
     static public bool endflag = false;
     
     static void Main()
@@ -28,5 +27,7 @@ partial class Program
     }
 
     public static partial void Draw();
-    public static partial void InitFood();
+    public static partial void FirstIteration();
+    public static partial void RegularIteration();
+    public static partial void LastIteration();
 }

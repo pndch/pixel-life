@@ -21,7 +21,11 @@ public partial class Bot : Object
                 while (true)
                 {
                     bots[i] = new Bot();
-                    if (Program.mash[bots[i].x, bots[i].y, 0] == 0) { Program.mash[bots[i].x, bots[i].y, 0] = 1; Program.mash[bots[i].x, bots[i].y, 1] = i; break; }
+                    if ( !Map.IsObject(bots[i].x, bots[i].y) )
+                    {
+                        Map.AddObject(bots[i].x, bots[i].y, bots[i]);
+                        break;
+                    }
                 }
             }
         }
@@ -41,7 +45,11 @@ public partial class Bot : Object
                 while (true)
                 {
                     bots[b] = new Bot();
-                    if (Program.mash[bots[b].x, bots[b].y, 0] == 0) { Program.mash[bots[b].x, bots[b].y, 0] = 1; Program.mash[bots[b].x, bots[b].y, 1] = b; break; }
+                    if ( !Map.IsObject(bots[b].x, bots[b].y) ) 
+                    {
+                        Map.AddObject(bots[b].x, bots[b].y, bots[b]);
+                        break; 
+                    }
                 }
 
                 for (int i = 0; i < g.eventsCount; i++)
@@ -65,7 +73,7 @@ public partial class Bot : Object
                     bots[b].rgb[i] = (byte)(Math.Abs(savedRgb[gnr, i] + temp * mutationCount) % 256);
                 }
 
-                bots[b].clr = new Raylib_cs.Color(bots[b].rgb[0], bots[b].rgb[1], bots[b].rgb[2]);
+                bots[b].color = new Raylib_cs.Color(bots[b].rgb[0], bots[b].rgb[1], bots[b].rgb[2]);
             }
         }
     }

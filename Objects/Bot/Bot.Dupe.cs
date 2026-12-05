@@ -20,7 +20,7 @@ public partial class Bot : Object
         bool placeFound = false;
         for (int i = 0; i<8; i++)
         {
-            if (Program.mash[bots[id].x, bots[id].y, 0] != 1) { placeFound = true; break; }
+            if (!Map.IsObject(bots[id].x, bots[id].y)) { placeFound = true; break; } //if (Program.mash[bots[id].x, bots[id].y, 0] != 1) { placeFound = true; break; }
             else
             {
                 switch (rnd.Next(4))
@@ -50,9 +50,9 @@ public partial class Bot : Object
 
         if (!placeFound) { return; } // если не получится найти место рядом с родителем просто удалим ребенка
 
-        if (Program.mash[bots[id].x, bots[id].y, 0] == 2) { bots[id].hp += 30; }
+        if (Map.ReturnObject(bots[id].x, bots[id].y) is Food) { bots[id].hp += 30; }
 
-        Program.mash[bots[id].x, bots[id].y, 0] = 1; Program.mash[bots[id].x, bots[id].y, 1] = id;
+        Map.AddObject(bots[id].x, bots[id].y, bots[id]); //Program.mash[bots[id].x, bots[id].y, 1] = id;
 
         int mutationCount = 0;
         int temp;
@@ -77,7 +77,7 @@ public partial class Bot : Object
             bots[id].rgb[i] = (byte)(Math.Abs(rgb[i] + temp * mutationCount) % 256);
         }
 
-        bots[id].clr = new Raylib_cs.Color(bots[id].rgb[0], bots[id].rgb[1], bots[id].rgb[2]);
+        bots[id].color = new Raylib_cs.Color(bots[id].rgb[0], bots[id].rgb[1], bots[id].rgb[2]);
 
 
         countAll += 1;

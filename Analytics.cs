@@ -24,7 +24,6 @@ public static class a
 {
     public static bool Aflag = true; //analytic flag
     public static bool Gflag = false; //genome print flag
-
     public static int avgLifetime100 = 0;
     public static int avgLifetime25 = 0;
     public static int timer = 0;

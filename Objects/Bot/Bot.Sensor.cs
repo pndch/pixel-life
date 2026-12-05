@@ -10,20 +10,45 @@ public partial class Bot : Object
     {
         sensOutput = new int[g.thingCount * g.sensorCount];
 
-        for (int i = 0; i < 8; i++) //заполнение первых 16 sensOutput тк там не может быть 2 вещи в одной клетке
+        // первые 8 соседних клеток
+        for (int i = 0; i < 8; i++)
         {
-            if (Program.mash[(x + mvm[i, 0] + g.maxX) % g.maxX, (y + mvm[i, 1] + g.maxY) % g.maxY, 0] != 0)
+            int cx = (x + mvm[i, 0] + g.maxX) % g.maxX;
+            int cy = (y + mvm[i, 1] + g.maxY) % g.maxY;
+
+            int thingIdx = Map.ReturnObject(cx, cy) switch
             {
-                sensOutput[i * g.thingCount - 1 + Program.mash[(x + mvm[i, 0] + g.maxX) % g.maxX, (y + mvm[i, 1] + g.maxY) % g.maxY, 0]] = 1;
+                Bot => 0,
+                Food => 1,
+                _ => -1
+            };
+
+            if (thingIdx >= 0 && thingIdx < g.thingCount)
+            {
+                sensOutput[i * g.thingCount + thingIdx] = 1;
             }
         }
+
+        // следующие 4 сектора по 3 клетки 
         for (int i = 0; i < 4; i++)
         {
             for (int j = 0; j < 3; j++)
             {
-                if (Program.mash[(x + mvm[8 + i * 3 + j, 0] + g.maxX) % g.maxX, (y + mvm[8 + i * 3 + j, 1] + g.maxY) % g.maxY, 0] != 0)
+                int mvmIdx = 8 + i * 3 + j;
+                int cx = (x + mvm[mvmIdx, 0] + g.maxX) % g.maxX;
+                int cy = (y + mvm[mvmIdx, 1] + g.maxY) % g.maxY;
+
+                int thingIdx = Map.ReturnObject(cx, cy) switch
                 {
-                    sensOutput[8 * g.thingCount + i * g.thingCount - 1 + Program.mash[(x + mvm[8 + i * 3 + j, 0] + g.maxX) % g.maxX, (y + mvm[8 + i * 3 + j, 1] + g.maxY) % g.maxY, 0]] = 1;
+                    Bot => 0,
+                    Food => 1,
+                    _ => -1
+                };
+
+                if (thingIdx >= 0 && thingIdx < g.thingCount)
+                {
+                    int index = 8 * g.thingCount + i * g.thingCount + thingIdx;
+                    sensOutput[index] = 1;
                 }
             }
         }

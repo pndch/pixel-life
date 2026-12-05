@@ -8,8 +8,8 @@
     // ----- window -----
     public const int height = 640;
     public const int width = 640;
-    public const byte size = 2;
-    public static int speed = 140; 
+    public const byte size = 4; //pixel size
+    public static int speed = 140; //fps
     public static bool FPSflag = true;
     public static bool Sflag = false; //stop flag
     public static bool Pflag = true; //pause flag

@@ -9,5 +9,6 @@ public class Object
 {
     public int x;
     public int y;
+    public Raylib_cs.Color color;
 }
 

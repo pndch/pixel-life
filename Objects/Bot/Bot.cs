@@ -28,7 +28,7 @@
     public int[] sensOutput;
 
     public byte[] rgb = new byte[3];
-    public Raylib_cs.Color clr = new Raylib_cs.Color();
+    //public new Raylib_cs.Color color = new Raylib_cs.Color();
 
     public Bot()
     {
@@ -36,7 +36,7 @@
         sensOutput = new int[g.thingCount * g.sensorCount];
 
         rnd.NextBytes(rgb);
-        clr = new Raylib_cs.Color(rgb[0], rgb[1], rgb[2]);
+        color = new Raylib_cs.Color(rgb[0], rgb[1], rgb[2]);
 
         for (int i = 0; i < g.eventsCount; i++)
         {

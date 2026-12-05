@@ -10,11 +10,7 @@ partial class Program
 {
     public static partial void Draw()
     {
-        mash = new int[g.width / g.size, g.height / g.size, 2];
-
-        Bot.Init(0);
-        InitFood();
-        a.restart();
+        FirstIteration();
 
         InitWindow(g.width, g.height, "pixel_life");
         SetTargetFPS(g.speed);
@@ -26,17 +22,10 @@ partial class Program
             {
                 if (Bot.countAlive <= 0)
                 {
-                    mash = new int[g.width / g.size, g.height / g.size, 2];
-                    Bot.Init(1);
-                    InitFood();
+                    LastIteration();
                     if (a.Aflag == true) { a.end(); }
                 }
-
-                for (int i = 0; i < Bot.countAll; i++)
-                {
-                    if (Bot.bots[i].alive) { Bot.bots[i].Move(); }
-                }
-
+                RegularIteration();
                 if (a.Aflag == true) { a.timer++; }
             }
 
@@ -45,21 +34,17 @@ partial class Program
             {
                 BeginDrawing();
                 ClearBackground(Raylib_cs.Color.Black);
-                if (g.Pflag == false)
+                if (!g.Pflag)
                 {
-                    if (g.Pflag == false && g.FPSflag == true) { DrawFPS(10, 10); }
-                    for (int i = 0; i < g.width / g.size; i++)
+                    if (g.FPSflag) { DrawFPS(10, 10); }
+                    for (int i = 0; i < Map.sizeX; i++)
                     {
-                        for (int j = 0; j < g.height / g.size; j++)
+                        for (int j = 0; j < Map.sizeY; j++)
                         {
-                            switch (mash[i, j, 0])
+                            Object? obj = Map.ReturnObject(i, j);
+                            if (obj != null)
                             {
-                                case 1:
-                                    DrawRectangle(Bot.bots[mash[i, j, 1]].x * g.size, Bot.bots[mash[i, j, 1]].y * g.size, g.size, g.size, Bot.bots[mash[i, j, 1]].clr);
-                                    break;
-                                case 2:
-                                    DrawRectangle(i * g.size, j * g.size, g.size, g.size, new Raylib_cs.Color(15, 200, 0, 120));
-                                    break;
+                                DrawRectangle(i * g.size, j * g.size, g.size, g.size, obj.color);
                             }
                         }
                     }
