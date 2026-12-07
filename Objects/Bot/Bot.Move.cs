@@ -8,7 +8,7 @@ using System.Xml.Serialization;
 public partial class Bot : Object
 {
      public partial void Move()
-    {
+     {
         if (!alive)
         {
             return;   
@@ -31,7 +31,7 @@ public partial class Bot : Object
             countAlive -= 1;
             if (countAlive < g.botTransferCount)
             {
-                Save(countAlive);
+                UnzipDNA(countAlive);
             }
             Map.DeleteObject(tmpx, tmpy);
             return;
@@ -76,9 +76,7 @@ public partial class Bot : Object
                 break;
         }
 
-        // ---invalid position check---
-        x = (x + g.maxX) % g.maxX;
-        y = (y + g.maxY) % g.maxY;
+        (x, y) = NormalizeXY(x, y);
 
         switch (Map.ReturnObject(x, y))
         {
@@ -88,8 +86,8 @@ public partial class Bot : Object
             case Food:
                 while (true)
                 {
-                    int tmpfx = rnd.Next(g.maxX);
-                    int tmpfy = rnd.Next(g.maxY);
+                    int tmpfx = rnd.Next(Map.sizeX);
+                    int tmpfy = rnd.Next(Map.sizeY);
 
                     if (Map.ReturnObject(tmpfx, tmpfy) == null)
                     {
@@ -99,9 +97,9 @@ public partial class Bot : Object
                 }
                 hp += g.foodEff;
                 break;
-
         }
+
         Map.AddObject(x, y, this);
-    }
+     }
 }
 

@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 public partial class Bot : Object
 {
-    public partial void Save(int x)
+    private partial void UnzipDNA(int x)
     {
         for (int i = 0; i < g.eventsCount; i++)
         {

@@ -14,8 +14,6 @@
     public static bool Sflag = false; //stop flag
     public static bool Pflag = true; //pause flag
     public static bool Dflag = true; // draw flag
-    public const int maxX = width / size; //удалить
-    public const int maxY = height / size; //удалить
 
     // ----- simulation -----
     public static int foodCount = 200;

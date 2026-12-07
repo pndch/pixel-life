@@ -1,20 +1,24 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.Configuration;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
 public partial class Bot : Object
 {
-    public partial void Sensor()
+    private partial int[] Sensor()
     {
-        sensOutput = new int[g.thingCount * g.sensorCount];
+        int[] sensOutput = new int[g.thingCount * g.sensorCount];
 
+        
+            x = (x + Map.sizeX) % Map.sizeX;
+            y = (y + Map.sizeY) % Map.sizeY;
+        
         // первые 8 соседних клеток
         for (int i = 0; i < 8; i++)
         {
-            int cx = (x + mvm[i, 0] + g.maxX) % g.maxX;
-            int cy = (y + mvm[i, 1] + g.maxY) % g.maxY;
+            var (cx, cy) = NormalizeXY(x + mvm[i, 0], y + mvm[i, 1]);
 
             int thingIdx = Map.ReturnObject(cx, cy) switch
             {
@@ -35,8 +39,7 @@ public partial class Bot : Object
             for (int j = 0; j < 3; j++)
             {
                 int mvmIdx = 8 + i * 3 + j;
-                int cx = (x + mvm[mvmIdx, 0] + g.maxX) % g.maxX;
-                int cy = (y + mvm[mvmIdx, 1] + g.maxY) % g.maxY;
+                var (cx, cy) = NormalizeXY(x + mvm[mvmIdx, 0], y + mvm[mvmIdx, 1]);
 
                 int thingIdx = Map.ReturnObject(cx, cy) switch
                 {
@@ -52,5 +55,7 @@ public partial class Bot : Object
                 }
             }
         }
+
+        return sensOutput;
     }
 }

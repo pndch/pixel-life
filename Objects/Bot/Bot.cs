@@ -1,11 +1,9 @@
 ﻿public partial class Bot : Object
 {
     private static Random rnd = new Random();
-
     public static Bot[] bots = new Bot[g.maximumBotCount];
     public static int countAlive = 0;
     public static int countAll = 0;
-
     public static int mvmCount = 20;
     public float[] probs = new float[g.eventsCount];
     public static int[,] mvm =
@@ -25,15 +23,10 @@
     public float[,] dna;
     public static float[,,] savedDna = new float[g.botTransferCount, g.eventsCount, g.thingCount * g.sensorCount];
     public static byte[,] savedRgb = new byte[g.botTransferCount, 3];
-    public int[] sensOutput;
-
     public byte[] rgb = new byte[3];
-    //public new Raylib_cs.Color color = new Raylib_cs.Color();
-
     public Bot()
     {
         dna = new float[g.eventsCount, g.thingCount * g.sensorCount];
-        sensOutput = new int[g.thingCount * g.sensorCount];
 
         rnd.NextBytes(rgb);
         color = new Raylib_cs.Color(rgb[0], rgb[1], rgb[2]);
@@ -48,14 +41,20 @@
 
         hp = g.startHP;
 
-        x = rnd.Next(g.maxX);
-        y = rnd.Next(g.maxY);
+        x = rnd.Next(Map.sizeX); 
+        y = rnd.Next(Map.sizeX);
     }
 
-    public partial void Dupe(int parentX, int parentY);
+    private partial void Dupe(int parentX, int parentY);
     public static partial void Init(int x);
     public partial void Move();
-    public partial void Save(int x);
-    public partial void Sensor();
-    public partial int Think();
+    private partial void UnzipDNA(int x);
+    private partial int[] Sensor();
+    private partial int Think();
+    private static (int, int) NormalizeXY(int x, int y)
+    {
+        x = (x + Map.sizeX) % Map.sizeX;
+        y = (y + Map.sizeY) % Map.sizeY;
+        return (x, y);
+    }
 }

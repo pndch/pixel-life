@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 public partial class Bot : Object
 {
-    public partial void Dupe(int parentX, int parentY)
+    private partial void Dupe(int parentX, int parentY)
     {
         int id = countAll;      //id нового бота
 
@@ -20,7 +20,7 @@ public partial class Bot : Object
         bool placeFound = false;
         for (int i = 0; i<8; i++)
         {
-            if (!Map.IsObject(bots[id].x, bots[id].y)) { placeFound = true; break; } //if (Program.mash[bots[id].x, bots[id].y, 0] != 1) { placeFound = true; break; }
+            if (!Map.IsObject(bots[id].x, bots[id].y)) { placeFound = true; break; }
             else
             {
                 switch (rnd.Next(4))
@@ -43,16 +43,18 @@ public partial class Bot : Object
                         break;
                 }
 
-                bots[id].x = (bots[id].x + g.maxX) % g.maxX;
-                bots[id].y = (bots[id].y + g.maxY) % g.maxY;
+                (bots[id].x, bots[id].y) = NormalizeXY(bots[id].x, bots[id].y);
             }
         }
 
         if (!placeFound) { return; } // если не получится найти место рядом с родителем просто удалим ребенка
 
-        if (Map.ReturnObject(bots[id].x, bots[id].y) is Food) { bots[id].hp += 30; }
+        if (Map.ReturnObject(bots[id].x, bots[id].y) is Food) 
+        { 
+            bots[id].hp += 30; 
+        }
 
-        Map.AddObject(bots[id].x, bots[id].y, bots[id]); //Program.mash[bots[id].x, bots[id].y, 1] = id;
+        Map.AddObject(bots[id].x, bots[id].y, bots[id]);
 
         int mutationCount = 0;
         int temp;

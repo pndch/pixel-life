@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("pixellife")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f39abf805a6b700d7c44d0fd5dcf91f4d066935c")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c44ffa4299bdf596e671f1213764e73fbb885363")]
 [assembly: System.Reflection.AssemblyProductAttribute("pixellife")]
 [assembly: System.Reflection.AssemblyTitleAttribute("pixellife")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

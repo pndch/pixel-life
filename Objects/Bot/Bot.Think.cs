@@ -6,13 +6,13 @@ using System.Threading.Tasks;
 
 public partial class Bot : Object
 {
-    public partial int Think()
+    private partial int Think()
     {
         Array.Clear(probs, 0, probs.Length);
         int result = 0;
         bool temp = false;
 
-        Sensor();
+        int[] sensOutput = Sensor();
 
         for (int i = 0; i < g.eventsCount; i++)
         {
