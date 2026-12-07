@@ -12,7 +12,7 @@ public partial class Bot : Object
         int result = 0;
         bool temp = false;
 
-        int[] sensOutput = Sensor();
+        float[] sensOutput = Sensor();
 
         for (int i = 0; i < g.eventsCount; i++)
         {

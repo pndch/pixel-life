@@ -3,16 +3,56 @@
   "WorkspaceRootPath": "D:\\repositories\\pixellife\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{544E651B-6C51-4D6A-881E-B6CB3D2CF5A5}|pixellife.csproj|d:\\repositories\\pixellife\\objects\\bot\\bot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{544E651B-6C51-4D6A-881E-B6CB3D2CF5A5}|pixellife.csproj|solutionrelative:objects\\bot\\bot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{544E651B-6C51-4D6A-881E-B6CB3D2CF5A5}|pixellife.csproj|d:\\repositories\\pixellife\\objects\\bot\\bot.unzipdna.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{544E651B-6C51-4D6A-881E-B6CB3D2CF5A5}|pixellife.csproj|solutionrelative:objects\\bot\\bot.unzipdna.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{544E651B-6C51-4D6A-881E-B6CB3D2CF5A5}|pixellife.csproj|d:\\repositories\\pixellife\\objects\\bot\\bot.think.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{544E651B-6C51-4D6A-881E-B6CB3D2CF5A5}|pixellife.csproj|solutionrelative:objects\\bot\\bot.think.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{544E651B-6C51-4D6A-881E-B6CB3D2CF5A5}|pixellife.csproj|d:\\repositories\\pixellife\\objects\\bot\\bot.sensor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{544E651B-6C51-4D6A-881E-B6CB3D2CF5A5}|pixellife.csproj|solutionrelative:objects\\bot\\bot.sensor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{544E651B-6C51-4D6A-881E-B6CB3D2CF5A5}|pixellife.csproj|d:\\repositories\\pixellife\\objects\\bot\\bot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{544E651B-6C51-4D6A-881E-B6CB3D2CF5A5}|pixellife.csproj|solutionrelative:objects\\bot\\bot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{544E651B-6C51-4D6A-881E-B6CB3D2CF5A5}|pixellife.csproj|d:\\repositories\\pixellife\\config.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{544E651B-6C51-4D6A-881E-B6CB3D2CF5A5}|pixellife.csproj|solutionrelative:config.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{544E651B-6C51-4D6A-881E-B6CB3D2CF5A5}|pixellife.csproj|d:\\repositories\\pixellife\\objects\\food\\food.createfood.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{544E651B-6C51-4D6A-881E-B6CB3D2CF5A5}|pixellife.csproj|solutionrelative:objects\\food\\food.createfood.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{544E651B-6C51-4D6A-881E-B6CB3D2CF5A5}|pixellife.csproj|d:\\repositories\\pixellife\\map.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{544E651B-6C51-4D6A-881E-B6CB3D2CF5A5}|pixellife.csproj|solutionrelative:map.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{544E651B-6C51-4D6A-881E-B6CB3D2CF5A5}|pixellife.csproj|d:\\repositories\\pixellife\\objects\\food\\food.createflavor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{544E651B-6C51-4D6A-881E-B6CB3D2CF5A5}|pixellife.csproj|solutionrelative:objects\\food\\food.createflavor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{544E651B-6C51-4D6A-881E-B6CB3D2CF5A5}|pixellife.csproj|d:\\repositories\\pixellife\\objects\\food\\flavor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{544E651B-6C51-4D6A-881E-B6CB3D2CF5A5}|pixellife.csproj|solutionrelative:objects\\food\\flavor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{544E651B-6C51-4D6A-881E-B6CB3D2CF5A5}|pixellife.csproj|d:\\repositories\\pixellife\\objects\\food\\food.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{544E651B-6C51-4D6A-881E-B6CB3D2CF5A5}|pixellife.csproj|solutionrelative:objects\\food\\food.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{544E651B-6C51-4D6A-881E-B6CB3D2CF5A5}|pixellife.csproj|d:\\repositories\\pixellife\\objects\\object.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{544E651B-6C51-4D6A-881E-B6CB3D2CF5A5}|pixellife.csproj|solutionrelative:objects\\object.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{544E651B-6C51-4D6A-881E-B6CB3D2CF5A5}|pixellife.csproj|d:\\repositories\\pixellife\\objects\\bot\\bot.move.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{544E651B-6C51-4D6A-881E-B6CB3D2CF5A5}|pixellife.csproj|solutionrelative:objects\\bot\\bot.move.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{544E651B-6C51-4D6A-881E-B6CB3D2CF5A5}|pixellife.csproj|d:\\repositories\\pixellife\\program\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{544E651B-6C51-4D6A-881E-B6CB3D2CF5A5}|pixellife.csproj|solutionrelative:program\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{544E651B-6C51-4D6A-881E-B6CB3D2CF5A5}|pixellife.csproj|d:\\repositories\\pixellife\\objects\\bot\\bot.init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -23,44 +63,16 @@
       "RelativeMoniker": "D:0:0:{544E651B-6C51-4D6A-881E-B6CB3D2CF5A5}|pixellife.csproj|solutionrelative:objects\\bot\\bot.dupe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{544E651B-6C51-4D6A-881E-B6CB3D2CF5A5}|pixellife.csproj|d:\\repositories\\pixellife\\objects\\bot\\bot.sensor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{544E651B-6C51-4D6A-881E-B6CB3D2CF5A5}|pixellife.csproj|solutionrelative:objects\\bot\\bot.sensor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{544E651B-6C51-4D6A-881E-B6CB3D2CF5A5}|pixellife.csproj|d:\\repositories\\pixellife\\objects\\bot\\bot.think.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{544E651B-6C51-4D6A-881E-B6CB3D2CF5A5}|pixellife.csproj|solutionrelative:objects\\bot\\bot.think.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{544E651B-6C51-4D6A-881E-B6CB3D2CF5A5}|pixellife.csproj|d:\\repositories\\pixellife\\config.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{544E651B-6C51-4D6A-881E-B6CB3D2CF5A5}|pixellife.csproj|solutionrelative:config.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{544E651B-6C51-4D6A-881E-B6CB3D2CF5A5}|pixellife.csproj|d:\\repositories\\pixellife\\map.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{544E651B-6C51-4D6A-881E-B6CB3D2CF5A5}|pixellife.csproj|solutionrelative:map.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{544E651B-6C51-4D6A-881E-B6CB3D2CF5A5}|pixellife.csproj|d:\\repositories\\pixellife\\analytics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{544E651B-6C51-4D6A-881E-B6CB3D2CF5A5}|pixellife.csproj|solutionrelative:analytics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{544E651B-6C51-4D6A-881E-B6CB3D2CF5A5}|pixellife.csproj|d:\\repositories\\pixellife\\program\\program.iteration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{544E651B-6C51-4D6A-881E-B6CB3D2CF5A5}|pixellife.csproj|solutionrelative:program\\program.iteration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{544E651B-6C51-4D6A-881E-B6CB3D2CF5A5}|pixellife.csproj|d:\\repositories\\pixellife\\program\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{544E651B-6C51-4D6A-881E-B6CB3D2CF5A5}|pixellife.csproj|solutionrelative:program\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{544E651B-6C51-4D6A-881E-B6CB3D2CF5A5}|pixellife.csproj|d:\\repositories\\pixellife\\program\\program.draw.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{544E651B-6C51-4D6A-881E-B6CB3D2CF5A5}|pixellife.csproj|solutionrelative:program\\program.draw.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{544E651B-6C51-4D6A-881E-B6CB3D2CF5A5}|pixellife.csproj|d:\\repositories\\pixellife\\analytics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{544E651B-6C51-4D6A-881E-B6CB3D2CF5A5}|pixellife.csproj|solutionrelative:analytics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{544E651B-6C51-4D6A-881E-B6CB3D2CF5A5}|pixellife.csproj|d:\\repositories\\pixellife\\objects\\food.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{544E651B-6C51-4D6A-881E-B6CB3D2CF5A5}|pixellife.csproj|solutionrelative:objects\\food.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{544E651B-6C51-4D6A-881E-B6CB3D2CF5A5}|pixellife.csproj|d:\\repositories\\pixellife\\objects\\object.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{544E651B-6C51-4D6A-881E-B6CB3D2CF5A5}|pixellife.csproj|solutionrelative:objects\\object.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{544E651B-6C51-4D6A-881E-B6CB3D2CF5A5}|pixellife.csproj|d:\\repositories\\pixellife\\program\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -86,7 +98,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 12,
+          "SelectedChildIndex": 16,
           "Children": [
             {
               "$type": "Bookmark",
@@ -110,54 +122,69 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "Program.Iteration.cs",
-              "DocumentMoniker": "D:\\repositories\\pixellife\\Program\\Program.Iteration.cs",
-              "RelativeDocumentMoniker": "Program\\Program.Iteration.cs",
-              "ToolTip": "D:\\repositories\\pixellife\\Program\\Program.Iteration.cs",
-              "RelativeToolTip": "Program\\Program.Iteration.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAIAAAAAAAAAA==",
+              "DocumentIndex": 8,
+              "Title": "Flavor.cs",
+              "DocumentMoniker": "D:\\repositories\\pixellife\\Objects\\Food\\Flavor.cs",
+              "RelativeDocumentMoniker": "Objects\\Food\\Flavor.cs",
+              "ToolTip": "D:\\repositories\\pixellife\\Objects\\Food\\Flavor.cs*",
+              "RelativeToolTip": "Objects\\Food\\Flavor.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAaAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-05T12:49:46.676Z",
+              "WhenOpened": "2026-12-07T18:12:08.689Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 7,
+              "Title": "Food.CreateFlavor.cs",
+              "DocumentMoniker": "D:\\repositories\\pixellife\\Objects\\Food\\Food.CreateFlavor.cs",
+              "RelativeDocumentMoniker": "Objects\\Food\\Food.CreateFlavor.cs",
+              "ToolTip": "D:\\repositories\\pixellife\\Objects\\Food\\Food.CreateFlavor.cs*",
+              "RelativeToolTip": "Objects\\Food\\Food.CreateFlavor.cs*",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwC4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T18:02:53.769Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Food.CreateFood.cs",
+              "DocumentMoniker": "D:\\repositories\\pixellife\\Objects\\Food\\Food.CreateFood.cs",
+              "RelativeDocumentMoniker": "Objects\\Food\\Food.CreateFood.cs",
+              "ToolTip": "D:\\repositories\\pixellife\\Objects\\Food\\Food.CreateFood.cs*",
+              "RelativeToolTip": "Objects\\Food\\Food.CreateFood.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T18:01:51.853Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
               "Title": "Object.cs",
               "DocumentMoniker": "D:\\repositories\\pixellife\\Objects\\Object.cs",
               "RelativeDocumentMoniker": "Objects\\Object.cs",
               "ToolTip": "D:\\repositories\\pixellife\\Objects\\Object.cs",
               "RelativeToolTip": "Objects\\Object.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-04T18:33:05.287Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Bot.Dupe.cs",
-              "DocumentMoniker": "D:\\repositories\\pixellife\\Objects\\Bot\\Bot.Dupe.cs",
-              "RelativeDocumentMoniker": "Objects\\Bot\\Bot.Dupe.cs",
-              "ToolTip": "D:\\repositories\\pixellife\\Objects\\Bot\\Bot.Dupe.cs",
-              "RelativeToolTip": "Objects\\Bot\\Bot.Dupe.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAALAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T17:32:29.594Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 11,
               "Title": "Bot.Move.cs",
               "DocumentMoniker": "D:\\repositories\\pixellife\\Objects\\Bot\\Bot.Move.cs",
               "RelativeDocumentMoniker": "Objects\\Bot\\Bot.Move.cs",
-              "ToolTip": "D:\\repositories\\pixellife\\Objects\\Bot\\Bot.Move.cs",
-              "RelativeToolTip": "Objects\\Bot\\Bot.Move.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAAE0AAAAAAAAAAAAAAA==",
+              "ToolTip": "D:\\repositories\\pixellife\\Objects\\Bot\\Bot.Move.cs*",
+              "RelativeToolTip": "Objects\\Bot\\Bot.Move.cs*",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAqwFgAAAA4AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-04T17:25:59.76Z",
               "EditorCaption": "",
@@ -165,7 +192,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 12,
               "Title": "Program.cs",
               "DocumentMoniker": "D:\\repositories\\pixellife\\Program\\Program.cs",
               "RelativeDocumentMoniker": "Program\\Program.cs",
@@ -179,13 +206,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 4,
               "Title": "Config.cs",
               "DocumentMoniker": "D:\\repositories\\pixellife\\Config.cs",
               "RelativeDocumentMoniker": "Config.cs",
-              "ToolTip": "D:\\repositories\\pixellife\\Config.cs",
-              "RelativeToolTip": "Config.cs",
-              "ViewState": "AgIAAA8AAAAAAAAAAAAkwB4AAAAkAAAAAAAAAA==",
+              "ToolTip": "D:\\repositories\\pixellife\\Config.cs*",
+              "RelativeToolTip": "Config.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-09-26T16:44:29.854Z",
               "EditorCaption": "",
@@ -193,13 +220,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 6,
               "Title": "Map.cs",
               "DocumentMoniker": "D:\\repositories\\pixellife\\Map.cs",
               "RelativeDocumentMoniker": "Map.cs",
-              "ToolTip": "D:\\repositories\\pixellife\\Map.cs",
-              "RelativeToolTip": "Map.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAcAAAAAAAAAA==",
+              "ToolTip": "D:\\repositories\\pixellife\\Map.cs*",
+              "RelativeToolTip": "Map.cs*",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAcwBEAAAAuAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-04T18:09:46.262Z",
               "EditorCaption": "",
@@ -207,13 +234,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 3,
               "Title": "Bot.cs",
               "DocumentMoniker": "D:\\repositories\\pixellife\\Objects\\Bot\\Bot.cs",
               "RelativeDocumentMoniker": "Objects\\Bot\\Bot.cs",
-              "ToolTip": "D:\\repositories\\pixellife\\Objects\\Bot\\Bot.cs",
-              "RelativeToolTip": "Objects\\Bot\\Bot.cs",
-              "ViewState": "AgIAABQAAAAAAAAAAAAuwC8AAAALAAAAAAAAAA==",
+              "ToolTip": "D:\\repositories\\pixellife\\Objects\\Bot\\Bot.cs*",
+              "RelativeToolTip": "Objects\\Bot\\Bot.cs*",
+              "ViewState": "AgIAABwAAAAAAAAAAAAUwDEAAAApAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-09-26T16:44:29.85Z",
               "EditorCaption": "",
@@ -221,35 +248,35 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "Analytics.cs",
-              "DocumentMoniker": "D:\\repositories\\pixellife\\Analytics.cs",
-              "RelativeDocumentMoniker": "Analytics.cs",
-              "ToolTip": "D:\\repositories\\pixellife\\Analytics.cs",
-              "RelativeToolTip": "Analytics.cs",
-              "ViewState": "AgIAACMAAAAAAAAAAAAkwC4AAAANAAAAAAAAAA==",
+              "DocumentIndex": 2,
+              "Title": "Bot.Sensor.cs",
+              "DocumentMoniker": "D:\\repositories\\pixellife\\Objects\\Bot\\Bot.Sensor.cs",
+              "RelativeDocumentMoniker": "Objects\\Bot\\Bot.Sensor.cs",
+              "ToolTip": "D:\\repositories\\pixellife\\Objects\\Bot\\Bot.Sensor.cs*",
+              "RelativeToolTip": "Objects\\Bot\\Bot.Sensor.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADcAAAAiAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-09-26T16:44:29.852Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Bot.Init.cs",
-              "DocumentMoniker": "D:\\repositories\\pixellife\\Objects\\Bot\\Bot.Init.cs",
-              "RelativeDocumentMoniker": "Objects\\Bot\\Bot.Init.cs",
-              "ToolTip": "D:\\repositories\\pixellife\\Objects\\Bot\\Bot.Init.cs",
-              "RelativeToolTip": "Objects\\Bot\\Bot.Init.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAADwAAAAZAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T17:33:51.808Z",
+              "WhenOpened": "2026-12-04T17:35:40.972Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "Bot.Think.cs",
+              "DocumentMoniker": "D:\\repositories\\pixellife\\Objects\\Bot\\Bot.Think.cs",
+              "RelativeDocumentMoniker": "Objects\\Bot\\Bot.Think.cs",
+              "ToolTip": "D:\\repositories\\pixellife\\Objects\\Bot\\Bot.Think.cs*",
+              "RelativeToolTip": "Objects\\Bot\\Bot.Think.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T17:35:15.297Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
               "Title": "Bot.UnzipDNA.cs",
               "DocumentMoniker": "D:\\repositories\\pixellife\\Objects\\Bot\\Bot.UnzipDNA.cs",
               "RelativeDocumentMoniker": "Objects\\Bot\\Bot.UnzipDNA.cs",
@@ -263,48 +290,76 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "Bot.Think.cs",
-              "DocumentMoniker": "D:\\repositories\\pixellife\\Objects\\Bot\\Bot.Think.cs",
-              "RelativeDocumentMoniker": "Objects\\Bot\\Bot.Think.cs",
-              "ToolTip": "D:\\repositories\\pixellife\\Objects\\Bot\\Bot.Think.cs",
-              "RelativeToolTip": "Objects\\Bot\\Bot.Think.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAANAAAAAAAAAA==",
+              "DocumentIndex": 14,
+              "Title": "Bot.Dupe.cs",
+              "DocumentMoniker": "D:\\repositories\\pixellife\\Objects\\Bot\\Bot.Dupe.cs",
+              "RelativeDocumentMoniker": "Objects\\Bot\\Bot.Dupe.cs",
+              "ToolTip": "D:\\repositories\\pixellife\\Objects\\Bot\\Bot.Dupe.cs*",
+              "RelativeToolTip": "Objects\\Bot\\Bot.Dupe.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAAYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T17:35:15.297Z",
+              "WhenOpened": "2026-12-04T17:32:29.594Z",
               "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Analytics.cs",
+              "DocumentMoniker": "D:\\repositories\\pixellife\\Analytics.cs",
+              "RelativeDocumentMoniker": "Analytics.cs",
+              "ToolTip": "D:\\repositories\\pixellife\\Analytics.cs",
+              "RelativeToolTip": "Analytics.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAkwC4AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-26T16:44:29.852Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Program.Iteration.cs",
+              "DocumentMoniker": "D:\\repositories\\pixellife\\Program\\Program.Iteration.cs",
+              "RelativeDocumentMoniker": "Program\\Program.Iteration.cs",
+              "ToolTip": "D:\\repositories\\pixellife\\Program\\Program.Iteration.cs",
+              "RelativeToolTip": "Program\\Program.Iteration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T12:49:46.676Z",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 13,
-              "Title": "Food.cs",
-              "DocumentMoniker": "D:\\repositories\\pixellife\\Objects\\Food.cs",
-              "RelativeDocumentMoniker": "Objects\\Food.cs",
-              "ToolTip": "D:\\repositories\\pixellife\\Objects\\Food.cs",
-              "RelativeToolTip": "Objects\\Food.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAARAAAAAAAAAA==",
+              "Title": "Bot.Init.cs",
+              "DocumentMoniker": "D:\\repositories\\pixellife\\Objects\\Bot\\Bot.Init.cs",
+              "RelativeDocumentMoniker": "Objects\\Bot\\Bot.Init.cs",
+              "ToolTip": "D:\\repositories\\pixellife\\Objects\\Bot\\Bot.Init.cs",
+              "RelativeToolTip": "Objects\\Bot\\Bot.Init.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAgwEsAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T18:38:21.651Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "Bot.Sensor.cs",
-              "DocumentMoniker": "D:\\repositories\\pixellife\\Objects\\Bot\\Bot.Sensor.cs",
-              "RelativeDocumentMoniker": "Objects\\Bot\\Bot.Sensor.cs",
-              "ToolTip": "D:\\repositories\\pixellife\\Objects\\Bot\\Bot.Sensor.cs",
-              "RelativeToolTip": "Objects\\Bot\\Bot.Sensor.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAaAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T17:35:40.972Z",
+              "WhenOpened": "2026-12-04T17:33:51.808Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 9,
+              "Title": "Food.cs",
+              "DocumentMoniker": "D:\\repositories\\pixellife\\Objects\\Food\\Food.cs",
+              "RelativeDocumentMoniker": "Objects\\Food\\Food.cs",
+              "ToolTip": "D:\\repositories\\pixellife\\Objects\\Food\\Food.cs",
+              "RelativeToolTip": "Objects\\Food\\Food.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T18:38:21.651Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
               "Title": "Program.Draw.cs",
               "DocumentMoniker": "D:\\repositories\\pixellife\\Program\\Program.Draw.cs",
               "RelativeDocumentMoniker": "Program\\Program.Draw.cs",
@@ -313,12 +368,11 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-04T17:53:59.68Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 18,
               "Title": "Form2.cs",
               "DocumentMoniker": "D:\\repositories\\pixellife\\Program\\Form2.cs",
               "RelativeDocumentMoniker": "Program\\Form2.cs",
@@ -331,7 +385,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 19,
               "Title": "Form1.cs",
               "DocumentMoniker": "D:\\repositories\\pixellife\\Program\\Form1.cs",
               "RelativeDocumentMoniker": "Program\\Form1.cs",
@@ -344,7 +398,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 20,
               "Title": "Form2.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
               "DocumentMoniker": "D:\\repositories\\pixellife\\Form2.cs",
               "RelativeDocumentMoniker": "Form2.cs",
@@ -355,7 +409,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 21,
               "Title": "Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
               "DocumentMoniker": "D:\\repositories\\pixellife\\Form1.cs",
               "RelativeDocumentMoniker": "Form1.cs",

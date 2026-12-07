@@ -15,7 +15,7 @@ public partial class Bot : Object
         }
         if (g.dupe && (hp >= g.dupeHP * 2) && (countAll < g.maximumBotCount))
         {
-            Dupe(this.x, this.y);
+            Dupe(x, y);
             return;
         }
 
@@ -86,8 +86,7 @@ public partial class Bot : Object
             case Food:
                 while (true)
                 {
-                    int tmpfx = rnd.Next(Map.sizeX);
-                    int tmpfy = rnd.Next(Map.sizeY);
+                    (int tmpfx, int tmpfy) = RandomXY();
 
                     if (Map.ReturnObject(tmpfx, tmpfy) == null)
                     {

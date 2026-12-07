@@ -28,7 +28,7 @@
 
     // ----- dna -----
     public const int sensorCount = 12;
-    public const int thingCount = 2;
+    public const int thingCount = 3;
     public const int eventsCount = 8;
 
     public static double mutationStep = 0.07;

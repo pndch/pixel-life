@@ -1,6 +1,5 @@
 ﻿public partial class Bot : Object
 {
-    private static Random rnd = new Random();
     public static Bot[] bots = new Bot[g.maximumBotCount];
     public static int countAlive = 0;
     public static int countAll = 0;
@@ -42,19 +41,14 @@
         hp = g.startHP;
 
         x = rnd.Next(Map.sizeX); 
-        y = rnd.Next(Map.sizeX);
+        y = rnd.Next(Map.sizeY);
     }
 
     private partial void Dupe(int parentX, int parentY);
     public static partial void Init(int x);
     public partial void Move();
     private partial void UnzipDNA(int x);
-    private partial int[] Sensor();
+    private partial float[] Sensor();
     private partial int Think();
-    private static (int, int) NormalizeXY(int x, int y)
-    {
-        x = (x + Map.sizeX) % Map.sizeX;
-        y = (y + Map.sizeY) % Map.sizeY;
-        return (x, y);
-    }
+    
 }

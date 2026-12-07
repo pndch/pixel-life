@@ -7,29 +7,31 @@ using System.Threading.Tasks;
 
 public partial class Bot : Object
 {
-    private partial int[] Sensor()
+    private partial float[] Sensor()
     {
-        int[] sensOutput = new int[g.thingCount * g.sensorCount];
+        float[] sensOutput = new float[g.thingCount * g.sensorCount];
 
-        
-            x = (x + Map.sizeX) % Map.sizeX;
-            y = (y + Map.sizeY) % Map.sizeY;
-        
+        (x, y) = NormalizeXY(x, y);
+
         // первые 8 соседних клеток
         for (int i = 0; i < 8; i++)
         {
             var (cx, cy) = NormalizeXY(x + mvm[i, 0], y + mvm[i, 1]);
 
-            int thingIdx = Map.ReturnObject(cx, cy) switch
+            switch (Map.ReturnObject(cx, cy))
             {
-                Bot => 0,
-                Food => 1,
-                _ => -1
-            };
-
-            if (thingIdx >= 0 && thingIdx < g.thingCount)
-            {
-                sensOutput[i * g.thingCount + thingIdx] = 1;
+                case Bot:
+                    sensOutput[i * g.thingCount + 0] = 1f;
+                    break;
+                case Food:
+                    sensOutput[i * g.thingCount + 1] = 1f;
+                    break;
+                case Flavor fl:
+                    if (fl.power > sensOutput[i * g.thingCount + 2])
+                    {
+                        sensOutput[i * g.thingCount + 2] = fl.power;
+                    }
+                    break;
             }
         }
 
@@ -41,17 +43,22 @@ public partial class Bot : Object
                 int mvmIdx = 8 + i * 3 + j;
                 var (cx, cy) = NormalizeXY(x + mvm[mvmIdx, 0], y + mvm[mvmIdx, 1]);
 
-                int thingIdx = Map.ReturnObject(cx, cy) switch
-                {
-                    Bot => 0,
-                    Food => 1,
-                    _ => -1
-                };
+                int index = 8 * g.thingCount + i * g.thingCount;
 
-                if (thingIdx >= 0 && thingIdx < g.thingCount)
+                switch (Map.ReturnObject(cx, cy))
                 {
-                    int index = 8 * g.thingCount + i * g.thingCount + thingIdx;
-                    sensOutput[index] = 1;
+                    case Bot:
+                        sensOutput[index + 0] = 1f;
+                        break;
+                    case Food:
+                        sensOutput[index + 1] = 1f;
+                        break;
+                    case Flavor fl:
+                        if (fl.power > sensOutput[index + 2])
+                        {
+                            sensOutput[index + 2] = fl.power;
+                        }
+                        break;
                 }
             }
         }

@@ -3,16 +3,19 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using System.Xml.Serialization;
 
 public static class Map
 {
     public const int sizeX = g.width / g.size;
     public const int sizeY = g.height / g.size;
     private static Object?[,] map = new Object?[sizeX, sizeY];
+    private static Flavor?[,] flavorMap = new Flavor?[sizeX, sizeY];
 
     public static void Reset()
     {
         map = new Object?[sizeX, sizeY];
+        flavorMap = new Flavor?[sizeX, sizeY];
     }
     public static void DeleteObject(int x, int y)
     {
@@ -27,6 +30,12 @@ public static class Map
             obj.y = y;
         }
     }
+    public static void AddFlavor(int x, int y, Flavor obj)
+    {
+        flavorMap[x, y] = obj;
+        obj.x = x;
+        obj.y = y;
+    }
     public static void MoveObject(int oldX, int oldY, int newX, int newY)
     {
         if (IsObject(oldX, oldY) && !IsObject(newX, newY))
@@ -39,6 +48,13 @@ public static class Map
     }
     public static Object? ReturnObject(int x, int y)
     {
+        if (map[x, y] == null)
+        {
+            if (flavorMap[x, y] != null)
+            {
+                return flavorMap[x, y];
+            }
+        }
         return map[x, y];
     }
     public static bool IsObject(int x, int y, Object? obj = null)
