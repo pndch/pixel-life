@@ -11,11 +11,13 @@ public static class Map
     public const int sizeY = g.height / g.size;
     private static Object?[,] map = new Object?[sizeX, sizeY];
     private static Flavor?[,] flavorMap = new Flavor?[sizeX, sizeY];
+    private static int[,] flavorCountMap = new int[sizeX, sizeY];
 
     public static void Reset()
     {
         map = new Object?[sizeX, sizeY];
         flavorMap = new Flavor?[sizeX, sizeY];
+        flavorCountMap = new int[sizeX, sizeY];
     }
     public static void DeleteObject(int x, int y)
     {
@@ -30,15 +32,24 @@ public static class Map
             obj.y = y;
         }
     }
+    public static int GetFlavorCount(int x, int y)
+    {
+        return flavorCountMap[x, y];
+    }
     public static void AddFlavor(int x, int y, Flavor obj)
     {
         flavorMap[x, y] = obj;
         obj.x = x;
         obj.y = y;
+        flavorCountMap[x, y] += 1;
     }
     public static void DeleteFlavor(int x, int y)
     {
-        flavorMap[x, y] = null;
+        if (flavorCountMap[x, y] == 1)
+        {
+            flavorMap[x, y] = null;
+        }
+        flavorCountMap[x, y] -= 1;
     }
     public static void MoveObject(int oldX, int oldY, int newX, int newY)
     {
