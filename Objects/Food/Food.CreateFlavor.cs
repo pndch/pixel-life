@@ -37,9 +37,11 @@ public partial class Food : Object
                     {
                         x = fx,
                         y = fy,
-                        power = Math.Max(0f, 1f - dist/r)
+                        power = Math.Max(0f, 1f - (dist/r))
                     };
+                    flavor.UpdateColor();
                     Map.AddFlavor(fx, fy, flavor);
+                    flavorList.Add(flavor);
                 }
             }
         }

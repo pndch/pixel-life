@@ -8,8 +8,7 @@ using System.Threading.Tasks;
 public partial class Food : Object
 {
     private static int flavorRange = 5;
-    private static Flavor[] flavorList;
-    public static int[,] foodList;
+    private List<Flavor> flavorList = new();
     
     public Food()
     {
@@ -18,6 +17,7 @@ public partial class Food : Object
 
     public static partial void CreateFood(int count);
     private partial void CreateFlavor(int r);
+    public partial void EatFood();
 
 }
 

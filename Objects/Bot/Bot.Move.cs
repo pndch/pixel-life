@@ -83,17 +83,9 @@ public partial class Bot : Object
             case Bot:
                 x = tmpx; y = tmpy;
                 break;
-            case Food:
-                while (true)
-                {
-                    (int tmpfx, int tmpfy) = RandomXY();
-
-                    if (Map.ReturnObject(tmpfx, tmpfy) == null)
-                    {
-                        Map.AddObject(tmpfx, tmpfy, new Food());
-                        break;
-                    }
-                }
+            case Food food:
+                food.EatFood();
+                Food.CreateFood(1);
                 hp += g.foodEff;
                 break;
         }

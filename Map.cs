@@ -36,6 +36,10 @@ public static class Map
         obj.x = x;
         obj.y = y;
     }
+    public static void DeleteFlavor(int x, int y)
+    {
+        flavorMap[x, y] = null;
+    }
     public static void MoveObject(int oldX, int oldY, int newX, int newY)
     {
         if (IsObject(oldX, oldY) && !IsObject(newX, newY))
